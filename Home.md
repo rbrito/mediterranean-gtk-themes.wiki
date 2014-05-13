@@ -13,4 +13,4 @@ Here are some helpful links on creating themes in GNOME:
 * [Evolve - sample theme](https://github.com/satya164/Evolve)
 * [GNOME Git repo](https://git.gnome.org/browse/gnome-themes-standard/)
 * [GTK+3 Reference Manual - Themeing in GTK+](https://developer.gnome.org/gtk3/3.4/theming.html)
-* [GTK CSS source code](https://developer.gnome.org/gtk3/3.4/GtkCssProvider.html)
+* [GTK CSS reference](https://developer.gnome.org/gtk3/3.4/GtkCssProvider.html)
