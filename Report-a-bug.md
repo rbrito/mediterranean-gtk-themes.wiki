@@ -34,4 +34,4 @@ _gtk-2-version:_ 2.24.25-0ubuntu1<br>
 The background color of the active tab is green.
 
 *What is the expected output?*<br>
-The border color should be a dark linear gradient.
+The background color should be a dark linear gradient.
