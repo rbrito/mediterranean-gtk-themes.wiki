@@ -13,11 +13,11 @@ _gtk-2-version:_ 2.24.25-0ubuntu1
 
 ![screenshot from 2015-02-12 15 43 10](...)
 
+*What do you see?*
+The background color of the active tab is green.
+
 *What is the expected output?*
 The border color should be a dark linear gradient.
-
-*What do you see instead?*
-The background color of the active tab is green.
 ```
 
 ### Example
@@ -30,8 +30,8 @@ _gtk-2-version:_ 2.24.25-0ubuntu1<br>
 
 ![screenshot from 2015-02-12 15 43 10] (https://cloud.githubusercontent.com/assets/1794599/6169493/14aba038-b2ce-11e4-9e73-1c56edc1666d.png)
 
+*What do you see?*<br>
+The background color of the active tab is green.
+
 *What is the expected output?*<br>
 The border color should be a dark linear gradient.
-
-*What do you see instead?*<br>
-The background color of the active tab is green.
