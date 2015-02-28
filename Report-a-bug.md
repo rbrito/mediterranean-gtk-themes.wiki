@@ -5,7 +5,7 @@ If not, please use the template below for issues. To get your current gtk versio
 ### Template
 ```
 _OS:_ Ubuntu 14.04
-_Themes:_ MediterraneanDarkest
+_Themes:_ MediterraneanDark
 _gtk-3-version:_ 3.12.2-0ubuntu15.2
 _gtk-2-version:_ 2.24.25-0ubuntu1
 
